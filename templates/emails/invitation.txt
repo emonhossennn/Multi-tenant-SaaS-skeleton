@@ -1,0 +1,13 @@
+You're invited to join {{ organization.name }}
+
+Hi there!
+
+{{ invited_by.first_name }} {{ invited_by.last_name }} has invited you to join {{ organization.name }}.
+
+Click the link below to accept the invitation:
+{{ accept_url }}
+
+This invitation will expire in 7 days.
+
+Best regards,
+The Team
